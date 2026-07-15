@@ -6,10 +6,10 @@ def pesquisar_empresa_web(nome_empresa: str) -> str:
     
     try:
         with DDGS() as ddgs:
-            # query simplificada para garantir o retorno
+            
             query = f"{nome_empresa} notícias negócios"
             
-            # Usando a sintaxe atualizada da biblioteca
+            
             resultados = list(ddgs.text(query, max_results=5))
             
         if not resultados:

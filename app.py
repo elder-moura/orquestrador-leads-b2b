@@ -33,17 +33,17 @@ nome_empresa = st.text_input(
     placeholder="Ex: Tesla, Nubank, BMW..."
 )
 
-# Atualiza o estado ao digitar
+
 st.session_state.nome_empresa_input = nome_empresa
 
-# Colunas para organizar os botões de ação na mesma linha
+
 col1, col2 = st.columns([4, 1])
 
 with col1:
     botao_buscar = st.button("🚀 Gerar Relatório de Inteligência", use_container_width=True)
 
 with col2:
-    # Botão de limpeza usando a função que criamos acima
+    
     botao_limpar = st.button("🧹 Limpar", on_click=limpar_pesquisa, use_container_width=True)
 
 # Processamento da busca
